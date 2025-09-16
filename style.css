@@ -1,0 +1,191 @@
+.home{
+    height: 100vh;
+    width: 100%;
+    background: url(image/back.webp);
+    background-repeat: no-repeat;
+background-size: cover;
+}
+.home .navbar{
+    background-color: rgba(0, 0, 0, 0.212);
+    height: 60px;
+}
+.navbar-brand{
+    font-weight: 900;
+    font-size: xx-large;
+}
+.navbar li{
+    margin-left: 80px;
+  transition: 0.9s;
+    font-weight: 700;
+}
+.navbar li :hover{
+  color: white;   
+   font-size: 20px;
+   font-weight: 800;
+}
+.navbar li ::marker {
+    color: white;
+}
+.navbar .collapse{
+    margin-left: 500px;
+    
+}
+
+.home .bt {
+    color: #fff;
+   
+ font-weight: 500;  
+    padding: 5px 40px;
+    border-radius: 20px;
+    transition: 0.3s;
+    background-color: rgb(119, 0, 0);
+}
+
+.home .bt:hover {
+    border: 2px solid black;
+     background:transparent;
+     font-size: large;
+    font-weight: bold;
+}
+
+.text h3{
+    font-weight: 700;
+    font-size: 45px;
+    color: #000;
+}
+.text h5{
+    font-size: 25px;
+    font-weight: 600;
+    color: #000;
+}
+.text p{
+    font-size: 15px;
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 4rem;
+}
+
+.home .text{
+    margin-top: 80px;
+    margin-left: 30px;
+}
+/*///////////////////////////////////////////////////MENU////////////////////////////////////////////////////*/
+.menu{
+    height: 100%;
+    width: 100%;
+}
+.menu .titre{
+    text-align: center;
+    font-size: xx-large;
+    font-weight: 800;
+    padding: 30px;
+}
+.row img{
+  
+   border-radius: 5px; height: 250px;
+
+}
+.row .card{
+    margin: 10px;
+    border: none;
+    border-radius: 15px;
+   
+}
+.menu button :hover{
+    background-color: black;
+}
+/*/////////////////////////////////////////FOOTER//////////////////////////////////////////////////////////*/
+footer{
+background-color: #000;
+color: white;
+height: 100%;
+position: relative;
+padding: 30px;
+
+}
+footer ul{
+    list-style: none;
+}
+
+.c4 {
+    position: relative;
+   
+    font-size: 20px;
+    top: 40%;
+    font-weight: 600;
+}
+.c4 i{
+    color: white;
+    padding: 5px;
+    font-size: 20px;
+    padding-top: 10px;
+    transition: .4s;
+}
+.c4 a :hover{
+    color: rgb(0, 0, 0);
+    font-size: 29px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+    .c32 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        margin-top: 22px;
+    }
+
+.c1{
+    
+    font-size: 59px;
+    font-weight: 900;
+    position: relative;
+    top: 33%;
+}
+.c2,.c32 li{
+    padding: 10px;
+}
+.c32 h6{
+    font-size: large;
+}
+.c3{
+    margin-top: 10px;
+    padding-left: 92px;
+}
+@media (max-width : 980px){
+.navbar ul {
+       
+        position: relative;
+        margin-left: -212px;
+        background-color: rgba(0, 0, 0, 0.537);
+        /* color: white; */
+        border-radius: 10px;
+        padding-right: 21px;
+        
+    }
+    .navbar li{
+        
+        padding: 28px 0px;
+        font-size: large;
+        font-weight: 700;
+    }
+    .navbar .collapse {
+        margin-left: 210px;
+    }
+    .navbar a{
+        color: white;
+    }
+    .c1 {
+        font-size: 59px;
+        font-weight: 900;
+        position: relative;
+        top: -10%;
+        text-align: center;
+    }
+    .c4{
+        text-align: center;
+    }
+    .c3{
+        padding-left: 0%;
+    }
+}
